@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MH Community - السيرفر الأسطوري</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Poppins:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <div class="scanlines"></div>
+    <div class="bg-overlay"></div>
+    <div class="cyber-grid"></div>
+    <div id="particles-container"></div>
+    <div id="shapes-container"></div>
+    
+    <!-- Fullscreen Invite Redirect Overlay -->
+    <div id="invite-overlay" class="invite-overlay hidden">
+        <div class="invite-content">
+            <div class="loading-ring">
+                <i class="fab fa-discord fa-3x" style="color: var(--secondary); animation: pulse-discord 1s infinite alternate;"></i>
+            </div>
+            <h2 class="holo-text" style="margin-top: 30px; font-size: 2.5rem;">جاري الاتصال بسيرفر MH...</h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p class="status-text glitch-text-small" id="status-text">جارٍ المصادقة مع ديسكورد...</p>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="logo">
+            <span class="mh-text holo-text">MH</span>
+        </div>
+        <div class="server-stats-nav">
+            <span class="online"><i class="fas fa-circle"></i> 22 Online</span>
+            <span class="members"><i class="fas fa-users"></i> 99 Members</span>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="badge glow-badge">
+                    Est. Jan 2026
+                    <div class="laser-scan"></div>
+                </div>
+                
+                <h1 class="glitch-text cyber-glitch" data-text="مجتمع MH الأسطوري">مجتمع MH الأسطوري</h1>
+                <p class="subtitle">المكان الأمثل لتجمع القيمرز ومحبي السوالف! <span>سيرفر ممتع للأصدقاء</span> للتعرف على أشخاص جدد، والاستمتاع بأقوى الفعاليات اليومية.</p>
+                
+                <div class="tags">
+                    <span><i class="fas fa-users"></i> Community</span>
+                    <span><i class="fas fa-gamepad"></i> Gaming</span>
+                    <span><i class="fas fa-tv"></i> Anime</span>
+                    <span><i class="fas fa-coffee"></i> Chilling</span>
+                    <span><i class="fas fa-user-friends"></i> Friends</span>
+                </div>
+
+                <div class="action-buttons">
+                    <!-- رابط سيرفر ديسكورد الخاص بك -->
+                    <a href="https://discord.gg/n5wqHxFK" target="_blank" class="join-btn epic-glow" id="join-server-btn">
+                        <span>Go to Server</span>
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="info.html" class="explore-btn" style="border-color: var(--secondary); box-shadow: 0 0 15px rgba(0, 210, 255, 0.4);">
+                        مزيد من المعلومات <i class="fas fa-info-circle"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Features Cards -->
+            <div class="features-row">
+                <div class="feature-card f-card-glow hover-float">
+                    <div class="f-icon"><i class="fas fa-laugh-beam"></i></div>
+                    <h3>متعة وأصدقاء</h3>
+                    <p>أفضل سيرفر ممتع للأصدقاء وتكوين العلاقات</p>
+                </div>
+                <div class="feature-card f-card-glow hover-float" style="animation-delay: 0.2s;">
+                    <div class="f-icon"><i class="fas fa-headset"></i></div>
+                    <h3>رومات صوتية</h3>
+                    <p>أعلى جودة صوت بدون لاق</p>
+                </div>
+                <div class="feature-card f-card-glow hover-float" style="animation-delay: 0.4s;">
+                    <div class="f-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>إدارة قوية</h3>
+                    <p>بيئة آمنة وخالية من المشاكل</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="games">
+            <div class="section-header">
+                <h2 class="holo-text">أقوى الألعاب التي نلعبها 🎮</h2>
+                <div class="header-line"></div>
+                <p>كل ألعابك المفضلة موجودة هنا، ابحث عن تيمك وابدأ اللعب!</p>
+            </div>
+            
+            <div class="games-grid">
+                <div class="game-card hover-float" style="--game-color: #ff4655; animation-delay: 0.1s;">
+                    <div class="game-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Valorant</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #f99e1a; animation-delay: 0.2s;">
+                    <div class="game-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Overwatch 2</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #ffffff; animation-delay: 0.3s;">
+                    <div class="game-icon"><i class="fas fa-cube"></i></div>
+                    <h3>Roblox</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #ffb800; animation-delay: 0.4s;">
+                    <div class="game-icon"><i class="fas fa-fighter-jet"></i></div>
+                    <h3>Call of Duty</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #0085ff; animation-delay: 0.5s;">
+                    <div class="game-icon"><i class="fas fa-car"></i></div>
+                    <h3>Rocket League</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #55ff55; animation-delay: 0.6s;">
+                    <div class="game-icon"><i class="fas fa-cubes"></i></div>
+                    <h3>Minecraft</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #52b72f; animation-delay: 0.7s;">
+                    <div class="game-icon"><i class="fas fa-car-side"></i></div>
+                    <h3>GTA V / FiveM</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #00e5ff; animation-delay: 0.8s;">
+                    <div class="game-icon"><i class="fas fa-dragon"></i></div>
+                    <h3>League of Legends</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #ff0000; animation-delay: 0.9s;">
+                    <div class="game-icon"><i class="fas fa-meteor"></i></div>
+                    <h3>Apex Legends</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #ffea00; animation-delay: 1.0s;">
+                    <div class="game-icon"><i class="fas fa-hammer"></i></div>
+                    <h3>Fortnite</h3>
+                </div>
+                <div class="game-card hover-float" style="--game-color: #a020f0; animation-delay: 1.1s;">
+                    <div class="game-icon"><i class="fas fa-ghost"></i></div>
+                    <h3>Fear to Fathom</h3>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="footer-content">
+                <h2 class="holo-text" style="font-family: 'Poppins', sans-serif; font-size: 2rem;">MH <span>Community</span></h2>
+                <p>صُنع بكل حب للاعبين العرب.</p>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
